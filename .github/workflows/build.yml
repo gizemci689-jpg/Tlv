@@ -1,0 +1,21 @@
+name: Android APK Derle
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Kodları indir
+        uses: actions/checkout@v4
+
+      - name: ZIP dosyasını ayıkla
+        run: |
+          unzip -o tv_teknik_servis_2000.zip -d .
+
+      - name:—
+      
